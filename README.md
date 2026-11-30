@@ -13,7 +13,7 @@ release sequence is implied.
 | Device | Comparison | Manifest |
 | --- | --- | --- |
 | `Mac16,1` | [15.8.2 (24H232) → 15.8.3 (24H314)](diffs/15_8_2_24H232_vs_15_8_3_24H314/README.md) | [provenance](manifests/15_8_2_24H232_vs_15_8_3_24H314.json) |
-| `Mac16,1` | [15.8.3 (24H241) → 15.8.4 (24H319)](diffs/15_8_3_24H241_vs_15_8_4_24H319/README.md) | [provenance](manifests/15_8_3_24H241_vs_15_8_4_24H319.json) |
+| `Mac16,1` | [15.8.4 (24H319) → 15.8.4 (24H322)](diffs/15_8_4_24H319_vs_15_8_4_24H322/README.md) | [provenance](manifests/15_8_4_24H319_vs_15_8_4_24H322.json) |
 
 ## Layout and integrity
 
