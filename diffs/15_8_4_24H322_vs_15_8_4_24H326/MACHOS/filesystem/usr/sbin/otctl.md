@@ -1,0 +1,16 @@
+## otctl
+
+> `/usr/sbin/otctl`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__const`
+
+```diff
+
+-61439.140.12.709.1
++61439.140.12.709.2
+   __TEXT.__text: 0x141dc
+   __TEXT.__auth_stubs: 0x3d0
+   __TEXT.__objc_stubs: 0x1fe0
+```
