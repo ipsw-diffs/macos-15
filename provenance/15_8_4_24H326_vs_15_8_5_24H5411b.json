@@ -1,0 +1,121 @@
+{
+  "catalog_commit": "eff1baf9d605b50b9135388f52448fb5d9feed19",
+  "discovery": {
+    "anchor": {
+      "appledb_path": "osFiles/macOS/24x - 15.x/24H232.json",
+      "beta": false,
+      "build": "24H232",
+      "metadata_source": "appledb",
+      "rc": false,
+      "released": "2026-10-26T00:00:00Z",
+      "source": {
+        "input": "Mac16,1_15.8.2_24H232_OTA.zip",
+        "kind": "ota",
+        "sha256": "99e7d1efcaa34f3c1917423afeec3b2537e56de8877505701991cf79858c8a65",
+        "size": 15639936417,
+        "url": "https://updates.cdn-apple.com/2026FallFCS/65f4fe25-6c7e-406d-b065-59c6ef1c6eb1/com_apple_MobileAsset_MacSoftwareUpdate/6f336caf9fb160263d65ce794229f241088fe41c.zip"
+      },
+      "version": "15.8.2"
+    },
+    "appledb": {
+      "commit": "d8b7932945a6a6d7f235d4421759f2e49421ce90",
+      "repository": "https://github.com/littlebyteorg/appledb"
+    },
+    "appledb_platform": "macOS",
+    "device": "Mac16,1",
+    "edges": [
+      {
+        "from": {
+          "appledb_path": "osFiles/macOS/24x - 15.x/24H326.json",
+          "beta": false,
+          "build": "24H326",
+          "metadata_source": "appledb",
+          "rc": false,
+          "released": "2026-12-14T00:00:00Z",
+          "source": {
+            "input": "Mac16,1_15.8.4_24H326_OTA.zip",
+            "kind": "ota",
+            "sha256": "0eee9acf61a9a3b552064c759be76bf668adf7e03de4bc7f08dc0e027c975979",
+            "size": 15630216442,
+            "url": "https://updates.cdn-apple.com/2026FallSeed/f8734b31-d258-4368-8ca9-ed506e3fce8b/com_apple_MobileAsset_MacSoftwareUpdate/e99f64fb279c1251a2a99c659f4ca519694da74b.zip"
+          },
+          "version": "15.8.4"
+        },
+        "kind": "ota",
+        "to": {
+          "appledb_path": "osFiles/macOS/24x - 15.x/24H5411b.json",
+          "beta": false,
+          "build": "24H5411b",
+          "metadata_source": "appledb",
+          "rc": true,
+          "released": "2026-12-15T00:00:00Z",
+          "source": {
+            "input": "Mac16,1_15.8.5_24H5411b_OTA.zip",
+            "kind": "ota",
+            "sha256": "cfec26f61d42c0f90b1ab1f56197ae61a7798fe2bd4fcd86239423cc587627f0",
+            "size": 15598906361,
+            "url": "https://updates.cdn-apple.com/2026WinterSeed/37776f72-5976-424c-8156-5ab71a7d1ce1/com_apple_MobileAsset_MacSoftwareUpdate/774772020235e299d58d98a027b7e6aa978c5444.zip"
+          },
+          "version": "15.8.5 RC"
+        }
+      }
+    ],
+    "latest": {
+      "appledb_path": "osFiles/macOS/24x - 15.x/24H5411b.json",
+      "beta": false,
+      "build": "24H5411b",
+      "metadata_source": "appledb",
+      "rc": true,
+      "released": "2026-12-15T00:00:00Z",
+      "source": {
+        "input": "Mac16,1_15.8.5_24H5411b_OTA.zip",
+        "kind": "ota",
+        "sha256": "cfec26f61d42c0f90b1ab1f56197ae61a7798fe2bd4fcd86239423cc587627f0",
+        "size": 15598906361,
+        "url": "https://updates.cdn-apple.com/2026WinterSeed/37776f72-5976-424c-8156-5ab71a7d1ce1/com_apple_MobileAsset_MacSoftwareUpdate/774772020235e299d58d98a027b7e6aa978c5444.zip"
+      },
+      "version": "15.8.5 RC"
+    },
+    "major_version": 15,
+    "pallas": {
+      "deferred": [],
+      "queried": true,
+      "used": []
+    },
+    "platform": "macOS",
+    "schema_version": 2,
+    "source_inventory": {
+      "observed": 119,
+      "selected": 3
+    },
+    "status": "candidate",
+    "track_id": "macos-15"
+  },
+  "generator": {
+    "name": "ipsw",
+    "version": "Version: 3.1.762, BuildCommit: 92be5e717612508ecc982618d31e8d394faad432"
+  },
+  "inputs": [
+    {
+      "role": "previous",
+      "sha256": "0eee9acf61a9a3b552064c759be76bf668adf7e03de4bc7f08dc0e027c975979",
+      "size": 15630216442,
+      "url": "https://updates.cdn-apple.com/2026FallSeed/f8734b31-d258-4368-8ca9-ed506e3fce8b/com_apple_MobileAsset_MacSoftwareUpdate/e99f64fb279c1251a2a99c659f4ca519694da74b.zip"
+    },
+    {
+      "role": "next",
+      "sha256": "cfec26f61d42c0f90b1ab1f56197ae61a7798fe2bd4fcd86239423cc587627f0",
+      "size": 15598906361,
+      "url": "https://updates.cdn-apple.com/2026WinterSeed/37776f72-5976-424c-8156-5ab71a7d1ce1/com_apple_MobileAsset_MacSoftwareUpdate/774772020235e299d58d98a027b7e6aa978c5444.zip"
+    }
+  ],
+  "schema_version": 1,
+  "signatures": {
+    "commit": "81178cfe6c8869612ef092f6471fce3e17d95b20",
+    "repository": "https://github.com/blacktop/symbolicator"
+  },
+  "source_commit": "f380dde55c20155cc585b1e631011a8133b28d38",
+  "source_tag": "payload/15_8_4_24H326_vs_15_8_5_24H5411b",
+  "workflow_commit": "714c316426d6d0ba0e0b20b1f46518a7d0754fc2",
+  "workflow_run": "https://github.com/ipsw-diffs/macos-15/actions/runs/49616602858"
+}
