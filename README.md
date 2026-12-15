@@ -12,11 +12,24 @@ release sequence is implied.
 
 | Device | Comparison | Manifest |
 | --- | --- | --- |
+| `Mac16,1` | [15.4 (24E248) → 15.4.1 (24E263)](diffs/15_4_24E248_vs_15_4_1_24E263/README.md) | [provenance](manifests/15_4_24E248_vs_15_4_1_24E263.json) |
+| `Mac16,1` | [15.5 (24F5042g) → 15.5 (24F5053f)](diffs/15_5_24F5042g_vs_15_5_24F5053f/README.md) | [provenance](manifests/15_5_24F5042g_vs_15_5_24F5053f.json) |
+| `Mac16,1` | [15.5 (24F5053f) → 15.5 (24F5053j)](diffs/15_5_24F5053f_vs_15_5_24F5053j/README.md) | [provenance](manifests/15_5_24F5053f_vs_15_5_24F5053j.json) |
+| `Mac16,1` | [15.5 (24F5053j) → 15.5 (24F5068b)](diffs/15_5_24F5053j_vs_15_5_24F5068b/README.md) | [provenance](manifests/15_5_24F5053j_vs_15_5_24F5068b.json) |
+| `Mac16,1` | [15.5 (24F5068b) → 15.5 (24F74)](diffs/15_5_24F5068b_vs_15_5_24F74/README.md) | [provenance](manifests/15_5_24F5068b_vs_15_5_24F74.json) |
+| `Mac16,1` | [15.5 (24F74) → 15.6 (24G5054d)](diffs/15_5_24F74_vs_15_6_24G5054d/README.md) | [provenance](manifests/15_5_24F74_vs_15_6_24G5054d.json) |
+| `Mac16,1` | [15.6 (24G5054d) → 15.6 (24G5065c)](diffs/15_6_24G5054d_vs_15_6_24G5065c/README.md) | [provenance](manifests/15_6_24G5054d_vs_15_6_24G5065c.json) |
+| `Mac16,1` | [15.6 (24G5065c) → 15.6 (24G5074c)](diffs/15_6_24G5065c_vs_15_6_24G5074c/README.md) | [provenance](manifests/15_6_24G5065c_vs_15_6_24G5074c.json) |
+| `Mac16,1` | [15.6 (24G5074c) → 15.6 (24G84)](diffs/15_6_24G5074c_vs_15_6_24G84/README.md) | [provenance](manifests/15_6_24G5074c_vs_15_6_24G84.json) |
+| `Mac16,1` | [15.6 (24G84) → 15.6.1 (24G90)](diffs/15_6_24G84_vs_15_6_1_24G90/README.md) | [provenance](manifests/15_6_24G84_vs_15_6_1_24G90.json) |
 | `Mac16,1` | [15.8.2 (24H232) → 15.8.3 (24H314)](diffs/15_8_2_24H232_vs_15_8_3_24H314/README.md) | [provenance](manifests/15_8_2_24H232_vs_15_8_3_24H314.json) |
 | `Mac16,1` | [15.8.3 (24H241) → 15.8.4 (24H319)](diffs/15_8_3_24H241_vs_15_8_4_24H319/README.md) | [provenance](manifests/15_8_3_24H241_vs_15_8_4_24H319.json) |
 | `Mac16,1` | [15.8.3 (24H314) → 15.8.3 (24H241)](diffs/15_8_3_24H314_vs_15_8_3_24H241/README.md) | [provenance](manifests/15_8_3_24H314_vs_15_8_3_24H241.json) |
 | `Mac16,1` | [15.8.4 (24H319) → 15.8.4 (24H322)](diffs/15_8_4_24H319_vs_15_8_4_24H322/README.md) | [provenance](manifests/15_8_4_24H319_vs_15_8_4_24H322.json) |
 | `Mac16,1` | [15.8.4 (24H322) → 15.8.4 (24H326)](diffs/15_8_4_24H322_vs_15_8_4_24H326/README.md) | [provenance](manifests/15_8_4_24H322_vs_15_8_4_24H326.json) |
+| `UniversalMac` | [15.0 (24A5279h) → 15.0 (24A5289g)](diffs/15_0_24A5279h__vs_15_0_24A5289g/TOC.md) | [provenance](manifests/15_0_24A5279h__vs_15_0_24A5289g.json) |
+| `UniversalMac` | [15.3.2 (24D81) → 15.4 (24E248)](diffs/15_3_2_24D81__vs_15_4_24E248/README.md) | [provenance](manifests/15_3_2_24D81__vs_15_4_24E248.json) |
+| `UniversalMac` | [15.4 (24E248) → 15.5 (24F5042g)](diffs/15_4_24E248__vs_15_5_24F5042g/README.md) | [provenance](manifests/15_4_24E248__vs_15_5_24F5042g.json) |
 
 ## Layout and integrity
 
