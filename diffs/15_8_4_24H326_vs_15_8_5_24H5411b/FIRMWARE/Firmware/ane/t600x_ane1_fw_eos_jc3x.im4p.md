@@ -1,0 +1,16 @@
+## t600x_ane1_fw_eos_jc3x.im4p
+
+> `Firmware/ane/t600x_ane1_fw_eos_jc3x.im4p`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__const`
+- `__TEXT.__cstring`
+
+```diff
+CStrings:
++ "19:32:47"
++ "Dec 12 2026"
+- "16:05:33"
+- "Nov 20 2026"
+```

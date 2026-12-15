@@ -1,0 +1,58 @@
+## SceneKit
+
+> `/System/iOSSupport/System/Library/Frameworks/SceneKit.framework/Versions/A/SceneKit`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__oslogstring`
+
+```diff
+
+ 603.915.0.0.0
+-  __TEXT.__text: 0x367b70
++  __TEXT.__text: 0x367cdc
+   __TEXT.__auth_stubs: 0x2f30
+   __TEXT.__objc_methlist: 0x1770c
+   __TEXT.__const: 0x26258
+
+   __TEXT.__unwind_info: 0xae58
+   __TEXT.__eh_frame: 0x38
+   __TEXT.__objc_classname: 0x1c40
+-  __TEXT.__objc_methname: 0x24512
++  __TEXT.__objc_methname: 0x24540
+   __TEXT.__objc_methtype: 0x1257a
+-  __TEXT.__objc_stubs: 0x1d440
+-  __DATA_CONST.__got: 0xbd0
++  __TEXT.__objc_stubs: 0x1d480
++  __DATA_CONST.__got: 0xbd8
+   __DATA_CONST.__const: 0x7a40
+   __DATA_CONST.__objc_classlist: 0x6c0
+   __DATA_CONST.__objc_catlist: 0xa0
+   __DATA_CONST.__objc_protolist: 0x338
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x9690
++  __DATA_CONST.__objc_selrefs: 0x96a0
+   __DATA_CONST.__objc_protorefs: 0x220
+   __DATA_CONST.__objc_superrefs: 0x5e0
+   __DATA_CONST.__objc_arraydata: 0x270
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libxml2.2.dylib
+   - /usr/lib/libz.1.dylib
+-  Functions: 19089
+-  Symbols:   28034
+-  CStrings:  15433
++  Functions: 19091
++  Symbols:   28037
++  CStrings:  15435
+ 
+Symbols:
++ _OBJC_CLASS_$_MTLCommandBufferDescriptor
++ _objc_msgSend$commandBufferWithDescriptor:
++ _objc_msgSend$setErrorOptions:
+CStrings:
++ "Welcome to SceneKit 603.915 (Dec 12 2026 23:07:43)"
++ "commandBufferWithDescriptor:"
++ "setErrorOptions:"
+- "Welcome to SceneKit 603.915 (Nov 20 2026 19:08:59)"
+```
