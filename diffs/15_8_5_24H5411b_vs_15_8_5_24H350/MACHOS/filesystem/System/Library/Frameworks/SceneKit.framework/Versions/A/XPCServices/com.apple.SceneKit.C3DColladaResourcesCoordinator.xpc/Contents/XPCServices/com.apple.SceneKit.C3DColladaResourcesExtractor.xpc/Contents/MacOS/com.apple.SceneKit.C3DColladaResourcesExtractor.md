@@ -1,0 +1,13 @@
+## com.apple.SceneKit.C3DColladaResourcesExtractor
+
+> `/System/Library/Frameworks/SceneKit.framework/Versions/A/XPCServices/com.apple.SceneKit.C3DColladaResourcesCoordinator.xpc/Contents/XPCServices/com.apple.SceneKit.C3DColladaResourcesExtractor.xpc/Contents/MacOS/com.apple.SceneKit.C3DColladaResourcesExtractor`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__oslogstring`
+
+```diff
+CStrings:
++ "Welcome to SceneKit 603.915 (Nov 20 2026 19:02:01)"
+- "Welcome to SceneKit 603.915 (Dec 12 2026 23:02:52)"
+```
