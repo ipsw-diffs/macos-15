@@ -28,6 +28,7 @@ release sequence is implied.
 | `Mac16,1` | [15.8.4 (24H319) → 15.8.4 (24H322)](diffs/15_8_4_24H319_vs_15_8_4_24H322/README.md) | [provenance](manifests/15_8_4_24H319_vs_15_8_4_24H322.json) |
 | `Mac16,1` | [15.8.4 (24H322) → 15.8.4 (24H326)](diffs/15_8_4_24H322_vs_15_8_4_24H326/README.md) | [provenance](manifests/15_8_4_24H322_vs_15_8_4_24H326.json) |
 | `Mac16,1` | [15.8.4 (24H326) → 15.8.5 (24H5411b)](diffs/15_8_4_24H326_vs_15_8_5_24H5411b/README.md) | [provenance](manifests/15_8_4_24H326_vs_15_8_5_24H5411b.json) |
+| `Mac16,1` | [15.8.5 (24H350) → 15.8.6 (24H5411c)](diffs/15_8_5_24H350_vs_15_8_6_24H5411c/README.md) | [provenance](manifests/15_8_5_24H350_vs_15_8_6_24H5411c.json) |
 | `Mac16,1` | [15.8.5 (24H5411b) → 15.8.5 (24H350)](diffs/15_8_5_24H5411b_vs_15_8_5_24H350/README.md) | [provenance](manifests/15_8_5_24H5411b_vs_15_8_5_24H350.json) |
 | `UniversalMac` | [15.0 (24A5279h) → 15.0 (24A5289g)](diffs/15_0_24A5279h__vs_15_0_24A5289g/TOC.md) | [provenance](manifests/15_0_24A5279h__vs_15_0_24A5289g.json) |
 | `UniversalMac` | [15.3.2 (24D81) → 15.4 (24E248)](diffs/15_3_2_24D81__vs_15_4_24E248/README.md) | [provenance](manifests/15_3_2_24D81__vs_15_4_24E248.json) |
